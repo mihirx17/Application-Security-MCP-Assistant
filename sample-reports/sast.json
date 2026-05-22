@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "title": "SQL Injection",
+      "severity": "High",
+      "file": "UserController.java",
+      "line": 42,
+      "cwe": "CWE-89"
+    },
+    {
+      "title": "Cross Site Scripting",
+      "severity": "High",
+      "file": "SearchController.java",
+      "line": 30,
+      "cwe": "CWE-79"
+    },
+    {
+      "title": "Hardcoded Credentials",
+      "severity": "Medium",
+      "file": "AuthService.java",
+      "line": 15,
+      "cwe": "CWE-798"
+    },
+    {
+      "title": "Insecure Deserialization",
+      "severity": "High",
+      "file": "SessionHandler.java",
+      "line": 88,
+      "cwe": "CWE-502"
+    },
+    {
+      "title": "Path Traversal",
+      "severity": "High",
+      "file": "FileDownload.java",
+      "line": 67,
+      "cwe": "CWE-22"
+    },
+    {
+      "title": "Weak Password Policy",
+      "severity": "Medium",
+      "file": "PasswordUtil.java",
+      "line": 21,
+      "cwe": "CWE-521"
+    },
+    {
+      "title": "Improper Error Handling",
+      "severity": "Low",
+      "file": "ErrorHandler.java",
+      "line": 48,
+      "cwe": "CWE-209"
+    }
+  ]
+}

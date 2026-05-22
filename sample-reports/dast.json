@@ -1,0 +1,40 @@
+{
+  "alerts": [
+    {
+      "name": "SQL Injection",
+      "risk": "High",
+      "url": "https://example.com/login",
+      "cweid": "CWE-89"
+    },
+    {
+      "name": "Cross Site Scripting",
+      "risk": "Medium",
+      "url": "https://example.com/search",
+      "cweid": "CWE-79"
+    },
+    {
+      "name": "Broken Authentication",
+      "risk": "High",
+      "url": "https://example.com/auth",
+      "cweid": "CWE-287"
+    },
+    {
+      "name": "Open Redirect",
+      "risk": "Low",
+      "url": "https://example.com/redirect",
+      "cweid": "CWE-601"
+    },
+    {
+      "name": "Sensitive Data Exposure",
+      "risk": "High",
+      "url": "https://example.com/payment",
+      "cweid": "CWE-200"
+    },
+    {
+      "name": "Security Misconfiguration",
+      "risk": "Medium",
+      "url": "https://example.com/config",
+      "cweid": "CWE-16"
+    }
+  ]
+}
